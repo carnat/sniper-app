@@ -1,433 +1,440 @@
 {
-  "last_updated": "2026-12-04T02:38:18Z",
-  "fx_rate": 33.86,
-  "vix": 18.46,
-  "spy_above_200dma": true,
+  "last_updated": "2026-12-07T10:40:17Z",
+  "fx_rate": 33.81,
+  "vix": 21.78,
+  "spy_above_200dma": false,
   "regime": "GREEN",
-  "updated": "2026-12-04T02:38:18Z",
-  "updated_bkk": "2026-12-04 09:38 GMT+7",
+  "updated": "2026-12-07T10:40:17Z",
+  "updated_bkk": "2026-12-07 17:40 GMT+7",
   "prices": {
     "VRT": {
-      "price": 205.54,
-      "prev_close": 202.97,
-      "change": 1.27,
-      "change_pct": 1.27,
-      "change5d": 18.56,
-      "adv": 7761885,
-      "volume": 4391600,
+      "price": 191.54,
+      "prev_close": 205.54,
+      "change": -6.81,
+      "change_pct": -6.81,
+      "change5d": 7.18,
+      "adv": 7338635,
+      "volume": 5999700,
       "high52w": 379.559,
       "low52w": 147.6386,
-      "sma50": 214.0301,
-      "sma200": 269.8848,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 212.9575,
+      "sma200": 269.6287,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "George Soros and 4 Other Big Funds Bought Parker-Hannifin Last Quarter, While 5 Sold. Who\u2019s Right?",
-          "headline": "George Soros and 4 Other Big Funds Bought Parker-Hannifin Last Quarter, While 5 Sold. Who\u2019s Right?",
-          "url": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-parker-hannifin-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261203-7vrxmvvx",
-          "publisher": "TIKR",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Revenues",
-          "headline": "SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Revenues",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snow-q3-earnings-miss-estimates-180400249.html",
+          "title": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+          "headline": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-075700722.html",
           "publisher": "Zacks",
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         },
         {
-          "title": "Is Vertiv Stock Still A Buy After Its Slide?",
-          "headline": "Is Vertiv Stock Still A Buy After Its Slide?",
-          "url": "https://www.trefis.com/stock/vrt/articles/630899/is-vertiv-stock-still-a-buy-after-its-slide/2026-12-03",
-          "publisher": "Trefis",
-          "date": "2026-12-03"
+          "title": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
+          "headline": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
+          "url": "https://www.fool.com/investing/2026/12/06/bloom-energy-makes-the-power-vertiv-protects-it-which-part-of-the-ai-data-center-power-stack-has-more-to-gain/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Billionaire Leon Cooperman Added 82% More Ashland and 49% More Capital One in a $3.2 Billion Portfolio",
+          "headline": "Billionaire Leon Cooperman Added 82% More Ashland and 49% More Capital One in a $3.2 Billion Portfolio",
+          "url": "https://247wallst.com/investing/2026/12/06/billionaire-leon-cooperman-added-82-more-ashland-and-49-more-capital-one-in-a-3-2-billion-portfolio/",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-06"
         }
       ]
     },
     "ASTS": {
-      "price": 30.39,
-      "prev_close": 30.13,
-      "change": 0.86,
-      "change_pct": 0.86,
-      "change5d": 16.79,
-      "adv": 21093810,
-      "volume": 11896800,
+      "price": 27.94,
+      "prev_close": 30.39,
+      "change": -8.06,
+      "change_pct": -8.06,
+      "change5d": 4.06,
+      "adv": 20896990,
+      "volume": 13795000,
       "high52w": 133.86,
       "low52w": 22.5,
-      "sma50": 40.8186,
-      "sma200": 69.0837,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 40.1562,
+      "sma200": 68.7914,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
-          "headline": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
-          "url": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-03"
+          "title": "What Makes Planet Labs (PL) a Compelling Idea for 2027?",
+          "headline": "What Makes Planet Labs (PL) a Compelling Idea for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/makes-planet-labs-pl-compelling-005556431.html",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-07"
         },
         {
-          "title": "Prime Delivery: Amazon Orders 120 More Launches From Blue Origin",
-          "headline": "Prime Delivery: Amazon Orders 120 More Launches From Blue Origin",
-          "url": "https://www.barrons.com/articles/amazon-blue-origin-leo-satellite-launch-deal-1f9a10fe?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "date": "2026-12-03"
+          "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
+          "headline": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html",
+          "publisher": "Investing.com",
+          "date": "2026-12-06"
         },
         {
-          "title": "How Low Could AST SpaceMobile Stock Fall?",
-          "headline": "How Low Could AST SpaceMobile Stock Fall?",
-          "url": "https://www.trefis.com/stock/asts/articles/630942/how-low-could-ast-spacemobile-stock-fall/2026-12-03",
-          "publisher": "Trefis",
-          "date": "2026-12-03"
+          "title": "A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.",
+          "headline": "A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.",
+          "url": "https://www.fool.com/investing/2026/12/05/a-new-2x-space-etf-just-launched-with-only-3-stocks-heres-the-1-id-own-outright/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-05"
         }
       ]
     },
     "VST": {
-      "price": 133.72,
-      "prev_close": 134.14,
-      "change": -0.31,
-      "change_pct": -0.31,
-      "change5d": 10.22,
-      "adv": 6373300,
-      "volume": 3415900,
+      "price": 129.05,
+      "prev_close": 133.72,
+      "change": -3.49,
+      "change_pct": -3.49,
+      "change5d": 5.22,
+      "adv": 5522025,
+      "volume": 3281400,
       "high52w": 181.7587,
       "low52w": 110.89,
-      "sma50": 138.4798,
-      "sma200": 149.5391,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 138.302,
+      "sma200": 149.3256,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
-          "headline": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
-          "url": "https://www.powermag.com/erock-will-supply-generators-for-486-mw-texas-data-center-campus/",
-          "publisher": "POWER Magazine",
-          "date": "2026-12-03"
+          "title": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
+          "headline": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
+          "url": "https://www.tikr.com/blog/bmo-cut-its-vistra-target-to-190-from-196-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261206-8hrx6rj5",
+          "publisher": "TIKR",
+          "date": "2026-12-06"
         },
         {
-          "title": "Vistra & Diamondback Partner on $2.3B Texas AI Power Project",
-          "headline": "Vistra & Diamondback Partner on $2.3B Texas AI Power Project",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-2-3b-171500913.html",
-          "publisher": "Zacks",
-          "date": "2026-12-03"
+          "title": "5 Most Popular Utility Stocks Among Hedge Funds Heading into 2027",
+          "headline": "5 Most Popular Utility Stocks Among Hedge Funds Heading into 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-utility-stocks-004310728.html",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-06"
         },
         {
-          "title": "Why Has Vistra Gone Quiet On This Business?",
-          "headline": "Why Has Vistra Gone Quiet On This Business?",
-          "url": "https://www.trefis.com/stock/vst/articles/630988/why-has-vistra-gone-quiet-on-this-business/2026-12-03",
-          "publisher": "Trefis",
-          "date": "2026-12-03"
+          "title": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names",
+          "headline": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names",
+          "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-reprice-vistra-stock-210914021.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-05"
         }
       ]
     },
     "MU": {
-      "price": 761.1,
-      "prev_close": 719.51,
-      "change": 5.78,
-      "change_pct": 5.78,
-      "change5d": 26.59,
-      "adv": 38760920,
-      "volume": 34572600,
+      "price": 727.08,
+      "prev_close": 761.1,
+      "change": -4.47,
+      "change_pct": -4.47,
+      "change5d": 12.39,
+      "adv": 38713195,
+      "volume": 36169900,
       "high52w": 1254.6095,
       "low52w": 221.4385,
-      "sma50": 862.3149,
-      "sma200": 783.7731,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 855.2493,
+      "sma200": 785.3233,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
-          "headline": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
-          "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock",
-          "publisher": "TheStreet",
-          "date": "2026-12-03"
+          "title": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
+          "headline": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
+          "url": "https://www.fool.com/investing/2026/12/07/micron-ceo-deliver-great-news-investors-should-you-buy-stock-before-dec-9/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-07"
         },
         {
-          "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-          "headline": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html",
-          "publisher": "Insider Monkey",
-          "date": "2026-12-03"
+          "title": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing",
+          "headline": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing",
+          "url": "https://stocktwits.com/news-articles/markets/equity/bernstein-slashes-micron-rating-sees-limited-upside-from-new-buybacks-price-increases/cN5WfFMR9tU",
+          "publisher": "Stocktwits",
+          "date": "2026-12-07"
         },
         {
-          "title": "Seagate Soars 23% in a Week on Morgan Stanley\u2019s Buy List. It\u2019s Still Nearly Half Off Its High",
-          "headline": "Seagate Soars 23% in a Week on Morgan Stanley\u2019s Buy List. It\u2019s Still Nearly Half Off Its High",
-          "url": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp",
-          "publisher": "TIKR",
-          "date": "2026-12-03"
+          "title": "Fantastic News for Micron Stock Investors!",
+          "headline": "Fantastic News for Micron Stock Investors!",
+          "url": "https://www.fool.com/investing/2026/12/07/fantastic-news-for-micron-stock-investors/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-07"
         }
       ]
     },
     "APH": {
-      "price": 82.08,
-      "prev_close": 81.86,
-      "change": 0.27,
-      "change_pct": 0.27,
-      "change5d": 12.32,
-      "adv": 16222580,
-      "volume": 11596800,
+      "price": 79.33,
+      "prev_close": 82.08,
+      "change": -3.35,
+      "change_pct": -3.35,
+      "change5d": 5.58,
+      "adv": 15794370,
+      "volume": 9880300,
       "high52w": 89.93,
       "low52w": 58.8249,
-      "sma50": 80.2624,
-      "sma200": 75.7495,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 80.1874,
+      "sma200": 75.77,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Three Amphenol Executives Are Cashing Out. Should Investors Worry?",
-          "headline": "Three Amphenol Executives Are Cashing Out. Should Investors Worry?",
-          "url": "https://247wallst.com/investing/2026/12/03/three-amphenol-executives-are-cashing-out-should-investors-worry/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-03"
+          "title": "New Strong Buy Stocks for December 7th",
+          "headline": "New Strong Buy Stocks for December 7th",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-7th-083300419.html",
+          "publisher": "Zacks",
+          "date": "2026-12-07"
         },
         {
-          "title": "Amphenol Stock: Is APH Outperforming the Technology  Sector?",
-          "headline": "Amphenol Stock: Is APH Outperforming the Technology  Sector?",
-          "url": "https://www.barchart.com/story/news/9115326/amphenol-stock-is-aph-outperforming-the-technology-sector",
-          "publisher": "Barchart",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Rosenblatt Just Cut Its Credo Target From $235 to $140",
-          "headline": "Rosenblatt Just Cut Its Credo Target From $235 to $140",
-          "url": "https://www.tikr.com/blog/rosenblatt-just-cut-its-credo-target-from-235-to-140?ref=yahoofinance&tlnk=yf-261203-mcgcx28w",
+          "title": "George Soros and 16 Other Big Funds Bought Celestica Last Quarter, While 6 Sold. Who\u2019s Right?",
+          "headline": "George Soros and 16 Other Big Funds Bought Celestica Last Quarter, While 6 Sold. Who\u2019s Right?",
+          "url": "https://www.tikr.com/blog/george-soros-and-16-other-big-funds-bought-celestica-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-mcgqg5m4",
           "publisher": "TIKR",
-          "date": "2026-12-03"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Data Center Leader Bucks AI Trade Unwind; Amps Up Near Highs",
+          "headline": "Data Center Leader Bucks AI Trade Unwind; Amps Up Near Highs",
+          "url": "https://www.investors.com/stock-lists/sector-leaders/amphenol-aph-stock-data-center-ai/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "date": "2026-12-04"
         }
       ]
     },
     "ANET": {
-      "price": 201.15,
-      "prev_close": 198.88,
-      "change": 1.14,
-      "change_pct": 1.14,
-      "change5d": 22.66,
-      "adv": 9562255,
-      "volume": 10217000,
+      "price": 196.05,
+      "prev_close": 201.15,
+      "change": -2.54,
+      "change_pct": -2.54,
+      "change5d": 12.2,
+      "adv": 9142420,
+      "volume": 6178200,
       "high52w": 217.41,
       "low52w": 115.42,
-      "sma50": 189.4584,
-      "sma200": 170.2837,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 189.2654,
+      "sma200": 170.5778,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Roth MKM\u2019s $200 Target Says Credo\u2019s Selloff Went Too Far",
-          "headline": "Roth MKM\u2019s $200 Target Says Credo\u2019s Selloff Went Too Far",
-          "url": "https://www.tikr.com/blog/roth-mkms-200-target-says-credos-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261203-2427gffv",
-          "publisher": "TIKR",
-          "date": "2026-12-03"
+          "title": "Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027?",
+          "headline": "Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/06/adobe-vs-arista-networks-which-stock-is-a-better-buy-for-2027/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-06"
         },
         {
-          "title": "The Bet Arista Networks Holders Made",
-          "headline": "The Bet Arista Networks Holders Made",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bet-arista-networks-holders-made-221137047.html",
+          "title": "Astera Labs And 2 Other Profitable AI Stocks To Own",
+          "headline": "Astera Labs And 2 Other Profitable AI Stocks To Own",
+          "url": "https://finance.yahoo.com/technology/ai/articles/astera-labs-2-other-profitable-051458216.html",
           "publisher": "Simply Wall St.",
-          "date": "2026-12-03"
+          "date": "2026-12-06"
         },
         {
-          "title": "Arista\u2019s CEO Is Selling Another $60 Million of Stock",
-          "headline": "Arista\u2019s CEO Is Selling Another $60 Million of Stock",
-          "url": "https://247wallst.com/investing/2026/12/03/aristas-ceo-is-selling-another-60-million-of-stock/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-03"
+          "title": "Mark Zuckerberg\u2019s Meta Stake Has Lost $52 Billion Since September. 12 Million of His Shares Are Pledged as Collateral",
+          "headline": "Mark Zuckerberg\u2019s Meta Stake Has Lost $52 Billion Since September. 12 Million of His Shares Are Pledged as Collateral",
+          "url": "https://www.tikr.com/blog/mark-zuckerbergs-meta-stake-has-lost-52-billion-since-september-12-million-of-his-shares-are-pledged-as-collateral?ref=yahoofinance&tlnk=yf-261205-j4qhrm57",
+          "publisher": "TIKR",
+          "date": "2026-12-04"
         }
       ]
     },
     "TSM": {
-      "price": 376.05,
-      "prev_close": 370.61,
-      "change": 1.47,
-      "change_pct": 1.47,
-      "change5d": 9.85,
-      "adv": 19084740,
-      "volume": 9638900,
+      "price": 358.41,
+      "prev_close": 376.05,
+      "change": -4.69,
+      "change_pct": -4.69,
+      "change5d": 1.43,
+      "adv": 18841925,
+      "volume": 13904500,
       "high52w": 487.47,
       "low52w": 272.9339,
-      "sma50": 410.964,
-      "sma200": 402.3479,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 409.1092,
+      "sma200": 402.3521,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Nvidia admits its chips reach China: What that costs shareholders",
-          "headline": "Nvidia admits its chips reach China: What that costs shareholders",
-          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
-          "publisher": "Yahoo Finance Video",
-          "date": "2026-12-03"
+          "title": "MediaTek-Denso automotive chip project put on hold \u2013 report",
+          "headline": "MediaTek-Denso automotive chip project put on hold \u2013 report",
+          "url": "https://www.just-auto.com/news/mediatek-denso-automotive-chip-project-hold/",
+          "publisher": "Just Auto",
+          "date": "2026-12-07"
         },
         {
-          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street\u2019s $590 Target by 2028?",
-          "headline": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street\u2019s $590 Target by 2028?",
-          "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-03"
+          "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+          "headline": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html",
+          "publisher": "Investing.com",
+          "date": "2026-12-07"
         },
         {
-          "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-          "headline": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "date": "2026-12-03"
+          "title": "TSMC Breaks Even at Just 25% Utilization and Has an \u201cEnormous Advantage,\u201d per SemiAnalysis. Time to Buy?",
+          "headline": "TSMC Breaks Even at Just 25% Utilization and Has an \u201cEnormous Advantage,\u201d per SemiAnalysis. Time to Buy?",
+          "url": "https://www.tikr.com/blog/tsmc-breaks-even-at-just-25-utilization-and-has-an-enormous-advantage-per-semianalysis-time-to-buy?ref=yahoofinance&tlnk=yf-261207-7wffjp3r",
+          "publisher": "TIKR",
+          "date": "2026-12-07"
         }
       ]
     },
     "ONDS": {
-      "price": 4.45,
-      "prev_close": 4.36,
-      "change": 2.06,
-      "change_pct": 2.06,
-      "change5d": 14.1,
-      "adv": 45819235,
-      "volume": 29678200,
+      "price": 4.34,
+      "prev_close": 4.45,
+      "change": -2.47,
+      "change_pct": -2.47,
+      "change5d": 5.85,
+      "adv": 44636320,
+      "volume": 26798300,
       "high52w": 15.28,
       "low52w": 3.48,
-      "sma50": 5.8433,
-      "sma200": 8.3238,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 5.7781,
+      "sma200": 8.2886,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
+        {
+          "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
+          "headline": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
+          "url": "https://www.tikr.com/blog/ondas-lost-18-in-a-month-despite-record-revenue-now-its-ceo-wont-pursue-growth-for-its-own-sake?ref=yahoofinance&tlnk=yf-261205-2jc9c4cc",
+          "publisher": "TIKR",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
+          "headline": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ondas-integrates-ai-bro-platform-131300032.html",
+          "publisher": "Zacks",
+          "date": "2026-12-04"
+        },
         {
           "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
           "headline": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
           "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/",
           "publisher": "24/7 Wall St.",
           "date": "2026-12-03"
-        },
-        {
-          "title": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
-          "headline": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
-          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
-          "headline": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
-          "url": "https://247wallst.com/investing/2026/12/02/unusual-machines-climbs-7-as-ceo-buys-100000-shares-ahead-of-investor-day-red-cat-and-ondas-slide-2/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-02"
         }
       ]
     },
     "FN": {
-      "price": 360.91,
-      "prev_close": 351.54,
-      "change": 2.67,
-      "change_pct": 2.67,
-      "change5d": 24.58,
-      "adv": 1247575,
-      "volume": 672700,
+      "price": 323.13,
+      "prev_close": 360.91,
+      "change": -10.47,
+      "change_pct": -10.47,
+      "change5d": 5.05,
+      "adv": 1201660,
+      "volume": 738400,
       "high52w": 748.89,
       "low52w": 264.25,
-      "sma50": 368.2606,
-      "sma200": 506.9478,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 366.756,
+      "sma200": 505.9943,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Zacks.com featured highlights include Intuitive Surgical, Fabrinet and RTX",
-          "headline": "Zacks.com featured highlights include Intuitive Surgical, Fabrinet and RTX",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-intuitive-130600389.html",
-          "publisher": "Zacks",
-          "date": "2026-12-03"
+          "title": "Fabrinet's 2027 Outlook: Scaling Optical Manufacturing for AI Infrastructure Demand",
+          "headline": "Fabrinet's 2027 Outlook: Scaling Optical Manufacturing for AI Infrastructure Demand",
+          "url": "https://www.fool.com/coverage/moneyball/2026/12/04/fabrinet-s-2027-outlook-scaling-optical-manufacturing-for-ai-infrastructure-demand/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-04"
         },
         {
-          "title": "Why Is Fabrinet (FN) Down 0.4% Since Last Earnings Report?",
-          "headline": "Why Is Fabrinet (FN) Down 0.4% Since Last Earnings Report?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-fabrinet-fn-down-0-153011881.html",
-          "publisher": "Zacks",
-          "date": "2026-12-02"
+          "title": "3 US AI Infrastructure Stocks for a Cooling Labor Market Watchlist",
+          "headline": "3 US AI Infrastructure Stocks for a Cooling Labor Market Watchlist",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-191544404.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-04"
         },
         {
-          "title": "3 Sales Growth Stocks to Buy Amid Inflation and Rate Hike Fears",
-          "headline": "3 Sales Growth Stocks to Buy Amid Inflation and Rate Hike Fears",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-sales-growth-stocks-buy-114700699.html",
-          "publisher": "Zacks",
-          "date": "2026-12-02"
+          "title": "Argent Exited Fabrinet (FN) Despite Continued Strength in AI Infrastructure",
+          "headline": "Argent Exited Fabrinet (FN) Despite Continued Strength in AI Infrastructure",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/argent-exited-fabrinet-fn-despite-172013271.html",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-04"
         }
       ]
     },
     "COHR": {
-      "price": 270.04,
-      "prev_close": 260.64,
-      "change": 3.61,
-      "change_pct": 3.61,
-      "change5d": 37.64,
-      "adv": 10835805,
-      "volume": 6076500,
+      "price": 244.3,
+      "prev_close": 270.04,
+      "change": -9.53,
+      "change_pct": -9.53,
+      "change5d": 9.16,
+      "adv": 10552090,
+      "volume": 9703000,
       "high52w": 440.0,
       "low52w": 160.23,
-      "sma50": 246.0912,
-      "sma200": 296.8991,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 245.165,
+      "sma200": 296.9582,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Short Sellers Doubt Coherent\u2019s (COHR) Spending Spree. Will AI Optics Demand Pay Off?",
-          "headline": "Short Sellers Doubt Coherent\u2019s (COHR) Spending Spree. Will AI Optics Demand Pay Off?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-doubt-coherent-cohr-225359775.html",
+          "title": "New Strong Buy Stocks for December 7th",
+          "headline": "New Strong Buy Stocks for December 7th",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-7th-083300419.html",
+          "publisher": "Zacks",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Reddit Discussions Highlight Coherent Corp. (COHR) as a Stock to Watch in 2027",
+          "headline": "Reddit Discussions Highlight Coherent Corp. (COHR) as a Stock to Watch in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-discussions-highlight-coherent-corp-005032804.html",
           "publisher": "Insider Monkey",
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         },
         {
-          "title": "Roth MKM\u2019s $200 Target Says Credo\u2019s Selloff Went Too Far",
-          "headline": "Roth MKM\u2019s $200 Target Says Credo\u2019s Selloff Went Too Far",
-          "url": "https://www.tikr.com/blog/roth-mkms-200-target-says-credos-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261203-2427gffv",
+          "title": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
+          "headline": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
+          "url": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8",
           "publisher": "TIKR",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-          "headline": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-          "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rebound-but-investors-still-doubt-the-lumentum-math?ref=yahoofinance&tlnk=yf-261203-wjxwvw33",
-          "publisher": "TIKR",
-          "date": "2026-12-03"
+          "date": "2026-12-05"
         }
       ]
     },
     "TSEM": {
-      "price": 145.12,
-      "prev_close": 141.4,
-      "change": 2.63,
-      "change_pct": 2.63,
-      "change5d": 19.2,
-      "adv": 3350775,
-      "volume": 1986900,
+      "price": 133.15,
+      "prev_close": 145.12,
+      "change": -8.25,
+      "change_pct": -8.25,
+      "change5d": 2.51,
+      "adv": 3229765,
+      "volume": 1936500,
       "high52w": 319.94,
       "low52w": 108.43,
-      "sma50": 178.6868,
-      "sma200": 206.0704,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 177.0042,
+      "sma200": 206.1069,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
+        {
+          "title": "5 Stocks That Will Make You Rich in 2027",
+          "headline": "5 Stocks That Will Make You Rich in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-2027-004851597.html",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Hancock Whitney And 2 Other High Growth Stocks To Own",
+          "headline": "Hancock Whitney And 2 Other High Growth Stocks To Own",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hancock-whitney-2-other-high-171217566.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-04"
+        },
         {
           "title": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
           "headline": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html",
           "publisher": "Simply Wall St.",
           "date": "2026-11-28"
-        },
-        {
-          "title": "GFS' AI Optical Connectivity Business Gains Traction: Can it Sustain?",
-          "headline": "GFS' AI Optical Connectivity Business Gains Traction: Can it Sustain?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/gfs-ai-optical-connectivity-business-112500727.html",
-          "publisher": "Zacks",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Missed the First AI Rally? 5 Oversold Stocks With 50%+ Upside Potential",
-          "headline": "Missed the First AI Rally? 5 Oversold Stocks With 50%+ Upside Potential",
-          "url": "https://finance.yahoo.com/technology/ai/articles/missed-first-ai-rally-5-162901628.html",
-          "publisher": "Insider Monkey",
-          "date": "2026-11-22"
         }
       ]
     },
     "BWXT": {
-      "price": 131.97,
-      "prev_close": 126.69,
-      "change": 4.17,
-      "change_pct": 4.17,
-      "change5d": 16.22,
-      "adv": 1412315,
-      "volume": 1637000,
+      "price": 131.03,
+      "prev_close": 131.97,
+      "change": -0.71,
+      "change_pct": -0.71,
+      "change5d": 12.4,
+      "adv": 1377110,
+      "volume": 1351500,
       "high52w": 240.5645,
       "low52w": 108.17,
-      "sma50": 129.1273,
-      "sma200": 174.5772,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 128.9807,
+      "sma200": 174.1939,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
+        {
+          "title": "BWX Technologies (BWXT) Secured A HALEU Fuel Processing Contract",
+          "headline": "BWX Technologies (BWXT) Secured A HALEU Fuel Processing Contract",
+          "url": "https://finance.yahoo.com/energy/articles/bwx-technologies-bwxt-secured-haleu-031714621.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-04"
+        },
         {
           "title": "BWX Technologies (BWXT) Stock Fair Value Edges Lower As Analysts Reset Expectations",
           "headline": "BWX Technologies (BWXT) Stock Fair Value Edges Lower As Analysts Reset Expectations",
@@ -441,140 +448,133 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-021240438.html",
           "publisher": "Simply Wall St.",
           "date": "2026-12-04"
-        },
-        {
-          "title": "10 Defense Stocks that Could Explode in 2027",
-          "headline": "10 Defense Stocks that Could Explode in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/10-defense-stocks-could-explode-210046815.html",
-          "publisher": "Insider Monkey",
-          "date": "2026-12-03"
         }
       ]
     },
     "MOD": {
-      "price": 148.01,
-      "prev_close": 143.07,
-      "change": 3.45,
-      "change_pct": 3.45,
-      "change5d": 8.56,
-      "adv": 2844840,
-      "volume": 1401100,
+      "price": 142.59,
+      "prev_close": 148.01,
+      "change": -3.66,
+      "change_pct": -3.66,
+      "change5d": 1.24,
+      "adv": 2440145,
+      "volume": 3107800,
       "high52w": 323.25,
       "low52w": 87.84,
-      "sma50": 146.1786,
-      "sma200": 209.5839,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 145.0914,
+      "sma200": 209.2042,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Modine Manufacturing Company (MOD) Was Sold to Reduce AI Exposure: What Does This Mean for Investors?",
-          "headline": "Modine Manufacturing Company (MOD) Was Sold to Reduce AI Exposure: What Does This Mean for Investors?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/modine-manufacturing-company-mod-sold-173931496.html",
-          "publisher": "Insider Monkey",
-          "date": "2026-12-03"
+          "title": "Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal",
+          "headline": "Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html",
+          "publisher": "Investing.com",
+          "date": "2026-12-07"
         },
         {
-          "title": "Why Is Modexus (MOD) Up 45.2% Since Last Earnings Report?",
-          "headline": "Why Is Modexus (MOD) Up 45.2% Since Last Earnings Report?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-modexus-mod-45-2-153016096.html",
-          "publisher": "Zacks",
-          "date": "2026-12-03"
+          "title": "Modexus shares surge on report of Samsung in talks to buy it",
+          "headline": "Modexus shares surge on report of Samsung in talks to buy it",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html",
+          "publisher": "Investing.com",
+          "date": "2026-12-07"
         },
         {
-          "title": "Is Vertiv Stock Still A Buy After Its Slide?",
-          "headline": "Is Vertiv Stock Still A Buy After Its Slide?",
-          "url": "https://www.trefis.com/stock/vrt/articles/630899/is-vertiv-stock-still-a-buy-after-its-slide/2026-12-03",
-          "publisher": "Trefis",
-          "date": "2026-12-03"
+          "title": "Is Samsung Electronics (KOSE:A005930) Weighing A $15 Billion AI Infrastructure Deal?",
+          "headline": "Is Samsung Electronics (KOSE:A005930) Weighing A $15 Billion AI Infrastructure Deal?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-weighing-161237176.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-05"
         }
       ]
     },
     "NBIS": {
-      "price": 114.85,
-      "prev_close": 102.32,
-      "change": 12.25,
-      "change_pct": 12.25,
-      "change5d": 35.13,
-      "adv": 34703180,
-      "volume": 30336600,
+      "price": 101.65,
+      "prev_close": 114.85,
+      "change": -11.49,
+      "change_pct": -11.49,
+      "change5d": 13.63,
+      "adv": 35077445,
+      "volume": 28159300,
       "high52w": 299.86,
       "low52w": 73.52,
-      "sma50": 161.494,
-      "sma200": 179.8938,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 158.6574,
+      "sma200": 179.864,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dylan Patel Says It \u201cStruck Gold\u201d",
-          "headline": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dylan Patel Says It \u201cStruck Gold\u201d",
-          "url": "https://www.tikr.com/blog/nebius-soars-35-in-a-week-on-snowflake-expansion-and-nasdaq-100-hopes-semianalysis-dylan-patel-says-it-struck-gold?ref=yahoofinance&tlnk=yf-261203-8h7qgr24",
-          "publisher": "TIKR",
-          "date": "2026-12-03"
+          "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
+          "headline": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
+          "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-win-3-ai-scenarios-morgan-stanley-neocloud-spending-forecast-falls/cN5W9xVR9tt",
+          "publisher": "Stocktwits",
+          "date": "2026-12-07"
         },
         {
-          "title": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
-          "headline": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-vs-nebius-analyst-sees-220500837.html",
-          "publisher": "TipRanks",
-          "date": "2026-12-03"
+          "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+          "headline": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html",
+          "publisher": "Bloomberg",
+          "date": "2026-12-07"
         },
         {
-          "title": "Nebius Group (NBIS) Just Gave Investors Something To Think About",
-          "headline": "Nebius Group (NBIS) Just Gave Investors Something To Think About",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-just-gave-211056835.html",
-          "publisher": "Simply Wall St.",
-          "date": "2026-12-03"
+          "title": "Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NBIS Are Charging",
+          "headline": "Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NBIS Are Charging",
+          "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB",
+          "publisher": "Stocktwits",
+          "date": "2026-12-07"
         }
       ]
     },
     "FORM": {
-      "price": 86.63,
-      "prev_close": 81.24,
-      "change": 6.63,
-      "change_pct": 6.63,
-      "change5d": 19.77,
-      "adv": 1515280,
-      "volume": 1291500,
+      "price": 79.83,
+      "prev_close": 86.63,
+      "change": -7.85,
+      "change_pct": -7.85,
+      "change5d": 7.31,
+      "adv": 1463045,
+      "volume": 659100,
       "high52w": 160.27,
       "low52w": 53.41,
-      "sma50": 104.0912,
-      "sma200": 114.1233,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 103.107,
+      "sma200": 114.0611,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "FormFactor (FORM) Stock May Be 15% Undervalued On Record Q3 Revenue",
-          "headline": "FormFactor (FORM) Stock May Be 15% Undervalued On Record Q3 Revenue",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/formfactor-form-stock-may-15-180933863.html",
+          "title": "3 AI Infrastructure Stocks To Watch With Up To 43% Earnings Growth",
+          "headline": "3 AI Infrastructure Stocks To Watch With Up To 43% Earnings Growth",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-130850258.html",
           "publisher": "Simply Wall St.",
-          "date": "2026-12-03"
+          "date": "2026-12-06"
         },
         {
-          "title": "Buy 5 Mid-Cap AI Infrastructure Stocks for December Amid Solid Upside",
-          "headline": "Buy 5 Mid-Cap AI Infrastructure Stocks for December Amid Solid Upside",
-          "url": "https://finance.yahoo.com/technology/ai/articles/buy-5-mid-cap-ai-120600930.html",
+          "title": "3 Reasons Why Growth Investors Shouldn't Overlook FormFactor (FORM)",
+          "headline": "3 Reasons Why Growth Investors Shouldn't Overlook FormFactor (FORM)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502776.html",
           "publisher": "Zacks",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
         },
         {
-          "title": "FormFactor (FORM) Down 25.8% Since Last Earnings Report: Can It Rebound?",
-          "headline": "FormFactor (FORM) Down 25.8% Since Last Earnings Report: Can It Rebound?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/formfactor-form-down-25-8-153025924.html",
+          "title": "Why Is Cirrus Logic (CRUS) Up 5.2% Since Last Earnings Report?",
+          "headline": "Why Is Cirrus Logic (CRUS) Up 5.2% Since Last Earnings Report?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-cirrus-logic-crus-5-153032592.html",
           "publisher": "Zacks",
-          "date": "2026-11-27"
+          "date": "2026-12-04"
         }
       ]
     },
     "ENTG": {
-      "price": 170.78,
-      "prev_close": 153.67,
-      "change": 11.13,
-      "change_pct": 11.13,
-      "change5d": 33.04,
-      "adv": 3627800,
-      "volume": 4283400,
-      "high52w": 186.6573,
+      "price": 159.35,
+      "prev_close": 170.78,
+      "change": -6.69,
+      "change_pct": -6.69,
+      "change5d": 17.18,
+      "adv": 3702945,
+      "volume": 3844000,
+      "high52w": 186.6574,
       "low52w": 83.1772,
-      "sma50": 148.2656,
-      "sma200": 140.5043,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 148.482,
+      "sma200": 140.6392,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
           "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
@@ -600,19 +600,26 @@
       ]
     },
     "ONTO": {
-      "price": 203.13,
-      "prev_close": 194.71,
-      "change": 4.32,
-      "change_pct": 4.32,
-      "change5d": 18.0,
-      "adv": 1214060,
-      "volume": 680600,
+      "price": 188.83,
+      "prev_close": 203.13,
+      "change": -7.04,
+      "change_pct": -7.04,
+      "change5d": 5.83,
+      "adv": 1173645,
+      "volume": 655400,
       "high52w": 386.46,
       "low52w": 146.79,
-      "sma50": 227.8982,
-      "sma200": 258.7312,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 226.0802,
+      "sma200": 258.5487,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
+        {
+          "title": "3 AI Memory Stocks to Watch After the Solidigm NAND Project Cancellation",
+          "headline": "3 AI Memory Stocks to Watch After the Solidigm NAND Project Cancellation",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-memory-stocks-watch-131124302.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-05"
+        },
         {
           "title": "Onto Innovation (ONTO) Raises Guidance but Faces Headwinds From Semiconductor Sentiment",
           "headline": "Onto Innovation (ONTO) Raises Guidance but Faces Headwinds From Semiconductor Sentiment",
@@ -626,177 +633,170 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/why-delta-electronics-stock-key-071144588.html",
           "publisher": "Simply Wall St.",
           "date": "2026-11-28"
-        },
-        {
-          "title": "Should You Add NVMI to Your Portfolio After a 41.7% Fall in 6 Months?",
-          "headline": "Should You Add NVMI to Your Portfolio After a 41.7% Fall in 6 Months?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/add-nvmi-portfolio-41-7-141100797.html",
-          "publisher": "Zacks",
-          "date": "2026-11-27"
         }
       ]
     },
     "LITE": {
-      "price": 612.64,
-      "prev_close": 587.32,
-      "change": 4.31,
-      "change_pct": 4.31,
-      "change5d": 28.55,
-      "adv": 5367830,
-      "volume": 4128200,
+      "price": 577.87,
+      "prev_close": 612.64,
+      "change": -5.68,
+      "change_pct": -5.68,
+      "change5d": 12.29,
+      "adv": 5098020,
+      "volume": 3738500,
       "high52w": 1143.0,
       "low52w": 309.07,
-      "sma50": 768.0299,
-      "sma200": 814.7813,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 761.0065,
+      "sma200": 814.4925,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull",
-          "headline": "Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-makes-buy-case-222802549.html",
-          "publisher": "TipRanks",
-          "date": "2026-12-03"
+          "title": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+          "headline": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-07"
         },
         {
-          "title": "5 Crowded Hedge Fund Stocks Targeted by Short Sellers",
-          "headline": "5 Crowded Hedge Fund Stocks Targeted by Short Sellers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-crowded-hedge-fund-stocks-220058025.html",
+          "title": "Inside Wall Street\u2019s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors\u2019 Top 5 Stock Picks",
+          "headline": "Inside Wall Street\u2019s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors\u2019 Top 5 Stock Picks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html",
           "publisher": "Insider Monkey",
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         },
         {
-          "title": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-          "headline": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
-          "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rebound-but-investors-still-doubt-the-lumentum-math?ref=yahoofinance&tlnk=yf-261203-wjxwvw33",
-          "publisher": "TIKR",
-          "date": "2026-12-03"
+          "title": "Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?",
+          "headline": "Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?",
+          "url": "https://www.fool.com/investing/2026/12/05/marvell-stock-has-shed-more-than-usd140-billion-since-june-what-went-wrong/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-05"
         }
       ]
     },
     "PLTR": {
-      "price": 181.77,
-      "prev_close": 183.84,
-      "change": -1.13,
-      "change_pct": -1.13,
-      "change5d": 11.11,
-      "adv": 23487435,
-      "volume": 15373000,
+      "price": 177.92,
+      "prev_close": 181.77,
+      "change": -2.12,
+      "change_pct": -2.12,
+      "change5d": 3.34,
+      "adv": 22507575,
+      "volume": 14713200,
       "high52w": 212.94,
       "low52w": 106.37,
-      "sma50": 181.998,
-      "sma200": 155.4074,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 181.7046,
+      "sma200": 155.6226,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Cathie Wood sells $10.9 million of surging AI stock",
-          "headline": "Cathie Wood sells $10.9 million of surging AI stock",
-          "url": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-10-9-million-of-surging-ai-stock-palantir-pltr",
-          "publisher": "TheStreet",
-          "date": "2026-12-03"
+          "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+          "headline": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+          "url": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-07"
         },
         {
-          "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-          "headline": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-          "url": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "date": "2026-12-03"
+          "title": "British rival to Palantir backed by Schroders in $30m funding deal",
+          "headline": "British rival to Palantir backed by Schroders in $30m funding deal",
+          "url": "https://uk.finance.yahoo.com/news/british-rival-palantir-backed-schroders-090000442.html",
+          "publisher": "The Telegraph",
+          "date": "2026-12-07"
         },
         {
-          "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-          "headline": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-          "url": "https://247wallst.com/investing/2026/12/03/c3-ai-stock-plunges-19-after-hours-as-it-pulls-its-full-year-forecast/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-03"
+          "title": "British rival to Palantir backed by Schroders in $30m funding deal",
+          "headline": "British rival to Palantir backed by Schroders in $30m funding deal",
+          "url": "https://www.telegraph.co.uk/business/2026/12/07/british-rival-palantir-backed-schroders-30m-funding-deal/",
+          "publisher": "The Telegraph",
+          "date": "2026-12-07"
         }
       ]
     },
     "KTOS": {
-      "price": 32.15,
-      "prev_close": 31.33,
-      "change": 2.62,
-      "change_pct": 2.62,
-      "change5d": 11.05,
-      "adv": 5100480,
-      "volume": 4019300,
+      "price": 30.89,
+      "prev_close": 32.15,
+      "change": -3.92,
+      "change_pct": -3.92,
+      "change5d": 1.65,
+      "adv": 4888015,
+      "volume": 2332700,
       "high52w": 134.0,
       "low52w": 26.6,
-      "sma50": 37.6086,
-      "sma200": 55.9679,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 37.286,
+      "sma200": 55.594,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk",
-          "headline": "RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-stock-other-defense-names-201403315.html",
-          "publisher": "Simply Wall St.",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Can AVAV's $315M Award Strengthen Its Defense Production Business?",
-          "headline": "Can AVAV's $315M Award Strengthen Its Defense Production Business?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-315m-award-strengthen-defense-144600420.html",
+          "title": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
+          "headline": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ondas-integrates-ai-bro-platform-131300032.html",
           "publisher": "Zacks",
-          "date": "2026-12-03"
+          "date": "2026-12-04"
         },
         {
-          "title": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
-          "headline": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
-          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-02"
+          "title": "Trump Says the $1.5 Trillion Military Request \u201cCannot Be Cut!\u201d That\u2019s Great News for Palantir",
+          "headline": "Trump Says the $1.5 Trillion Military Request \u201cCannot Be Cut!\u201d That\u2019s Great News for Palantir",
+          "url": "https://www.tikr.com/blog/trump-says-the-1-5-trillion-military-request-cannot-be-cut-thats-great-news-for-palantir?ref=yahoofinance&tlnk=yf-261204-w6px8j82",
+          "publisher": "TIKR",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "The Pentagon Is Pouring Money Into Drones: Here\u2019s Which Stock Wins the Defense Dollars.",
+          "headline": "The Pentagon Is Pouring Money Into Drones: Here\u2019s Which Stock Wins the Defense Dollars.",
+          "url": "https://www.fool.com/investing/2026/12/04/the-pentagon-is-pouring-money-into-drones-heres-which-stock-wins-the-defense-dollars/",
+          "publisher": "Motley Fool",
+          "date": "2026-12-04"
         }
       ]
     },
     "RKLB": {
-      "price": 60.13,
-      "prev_close": 58.56,
-      "change": 2.68,
-      "change_pct": 2.68,
-      "change5d": 27.88,
-      "adv": 18960460,
-      "volume": 11281800,
+      "price": 55.93,
+      "prev_close": 60.13,
+      "change": -6.98,
+      "change_pct": -6.98,
+      "change5d": 9.93,
+      "adv": 18588245,
+      "volume": 11644700,
       "high52w": 151.0,
       "low52w": 42.12,
-      "sma50": 59.1488,
-      "sma200": 77.0017,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 58.7952,
+      "sma200": 76.8985,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
-          "headline": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
-          "url": "https://www.fool.com/investing/2026/12/03/rocket-lab-stock-is-down-over-60-from-its-peak-but-customers-are-paying-more-to-wait-in-line/",
+          "title": "Rocket Lab\u2019s Neutron Delay Puts Jim Cramer\u2019s Speculative Pick to the Test",
+          "headline": "Rocket Lab\u2019s Neutron Delay Puts Jim Cramer\u2019s Speculative Pick to the Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-neutron-delay-puts-155523191.html",
+          "publisher": "Insider Monkey",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Musk Calls SpaceX\u2019s Lead in Mass to Orbit \u201can SI Curve.\u201d Rocket Lab Is Chasing It",
+          "headline": "Musk Calls SpaceX\u2019s Lead in Mass to Orbit \u201can SI Curve.\u201d Rocket Lab Is Chasing It",
+          "url": "https://www.tikr.com/blog/musk-calls-spacexs-lead-in-mass-to-orbit-an-si-curve-rocket-lab-is-chasing-it?ref=yahoofinance&tlnk=yf-261206-7cq28m8p",
+          "publisher": "TIKR",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.",
+          "headline": "A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.",
+          "url": "https://www.fool.com/investing/2026/12/05/a-new-2x-space-etf-just-launched-with-only-3-stocks-heres-the-1-id-own-outright/",
           "publisher": "Motley Fool",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
-          "headline": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
-          "url": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Yorkville Ives Initiates Coverage Of RKLB Stock \u2013 Highlights Market\u2019s Recognition Of Generational Shift In US Military, Space Technology",
-          "headline": "Yorkville Ives Initiates Coverage Of RKLB Stock \u2013 Highlights Market\u2019s Recognition Of Generational Shift In US Military, Space Technology",
-          "url": "https://stocktwits.com/news-articles/markets/equity/yorkville-ives-initiates-coverage-of-rklb-stock-highlights-market-s-recognition-of-generational-shift-in-us-military-space-technology/cN55DxCR9A1",
-          "publisher": "Stocktwits",
-          "date": "2026-12-03"
+          "date": "2026-12-05"
         }
       ]
     },
     "SATL": {
-      "price": 2.72,
-      "prev_close": 2.74,
-      "change": -0.73,
-      "change_pct": -0.73,
-      "change5d": 7.72,
-      "adv": 5487455,
-      "volume": 4420900,
+      "price": 2.425,
+      "prev_close": 2.72,
+      "change": -10.85,
+      "change_pct": -10.85,
+      "change5d": -8.49,
+      "adv": 5531545,
+      "volume": 2725600,
       "high52w": 12.0,
       "low52w": 1.65,
-      "sma50": 3.9097,
-      "sma200": 5.2079,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 3.8394,
+      "sma200": 5.2037,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
           "title": "The Dates That Matter Most For Planet Labs Stock",
@@ -822,169 +822,169 @@
       ]
     },
     "PL": {
-      "price": 12.19,
-      "prev_close": 12.04,
-      "change": 1.25,
-      "change_pct": 1.25,
-      "change5d": 14.89,
-      "adv": 7035915,
-      "volume": 4746900,
+      "price": 11.31,
+      "prev_close": 12.19,
+      "change": -7.22,
+      "change_pct": -7.22,
+      "change5d": 0.98,
+      "adv": 6881215,
+      "volume": 6696200,
       "high52w": 51.76,
       "low52w": 9.71,
-      "sma50": 14.0406,
-      "sma200": 25.3216,
-      "market_time": "2026-12-03T00:00:00",
+      "sma50": 13.9144,
+      "sma200": 25.2526,
+      "market_time": "2026-12-04T00:00:00",
       "news": [
         {
-          "title": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
-          "headline": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
-          "url": "https://247wallst.com/investing/2026/12/02/this-companys-backlog-could-tell-investors-something-important-about-its-future/",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-02"
+          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+          "headline": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-06"
         },
         {
-          "title": "Own Planet Labs? Its Cash Came Mostly From Investors",
-          "headline": "Own Planet Labs? Its Cash Came Mostly From Investors",
-          "url": "https://www.trefis.com/stock/pl/articles/630432/own-planet-labs-its-cash-came-mostly-from-investors/2026-12-02",
-          "publisher": "Trefis",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Planet Labs (PL): A Defense-Driven Satellite Data Play That Still Needs Capital",
-          "headline": "Planet Labs (PL): A Defense-Driven Satellite Data Play That Still Needs Capital",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-pl-defense-driven-120757215.html",
+          "title": "What Makes Planet Labs (PL) a Compelling Idea for 2027?",
+          "headline": "What Makes Planet Labs (PL) a Compelling Idea for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/makes-planet-labs-pl-compelling-005556431.html",
           "publisher": "Insider Monkey",
-          "date": "2026-12-01"
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Planet Labs\u2019 Defense Revenue Just Doubled\u2014Here\u2019s What Unlocks a $30 Rebound in 2027",
+          "headline": "Planet Labs\u2019 Defense Revenue Just Doubled\u2014Here\u2019s What Unlocks a $30 Rebound in 2027",
+          "url": "https://247wallst.com/investing/2026/12/04/planet-labs-defense-revenue-just-doubled-heres-what-unlocks-a-30-rebound-in-2027/",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-04"
         }
       ]
     },
     "SOXX": {
-      "price": 147.3,
-      "prev_close": 141.16,
-      "change": 4.35,
-      "change_pct": 4.35,
-      "change5d": 15.1,
-      "adv": 48736650,
-      "volume": 35452900,
+      "price": 137.6,
+      "prev_close": 147.3,
+      "change": -6.59,
+      "change_pct": -6.59,
+      "change5d": 2.63,
+      "adv": 47888600,
+      "volume": 46144100,
       "high52w": 218.5071,
       "low52w": 94.6448,
-      "sma50": 161.8363,
-      "sma200": 161.6571,
-      "market_time": "2026-12-03T00:00:00",
-      "ytd_pct": -53.04
+      "sma50": 160.8145,
+      "sma200": 161.753,
+      "market_time": "2026-12-04T00:00:00",
+      "ytd_pct": -56.14
     },
     "ITA": {
-      "price": 73.74,
-      "prev_close": 72.71,
-      "change": 1.42,
-      "change_pct": 1.42,
-      "change5d": 7.23,
-      "adv": 2207540,
-      "volume": 1244200,
+      "price": 73.17,
+      "prev_close": 73.74,
+      "change": -0.77,
+      "change_pct": -0.77,
+      "change5d": 3.99,
+      "adv": 2080795,
+      "volume": 2181000,
       "high52w": 85.4343,
       "low52w": 65.7867,
-      "sma50": 69.7509,
-      "sma200": 75.3201,
-      "market_time": "2026-12-03T00:00:00"
+      "sma50": 69.7959,
+      "sma200": 75.2811,
+      "market_time": "2026-12-04T00:00:00"
     },
     "XLU": {
-      "price": 44.65,
-      "prev_close": 44.5,
-      "change": 0.34,
-      "change_pct": 0.34,
-      "change5d": 2.38,
-      "adv": 24218205,
-      "volume": 23435700,
+      "price": 44.41,
+      "prev_close": 44.65,
+      "change": -0.54,
+      "change_pct": -0.54,
+      "change5d": 1.55,
+      "adv": 23324855,
+      "volume": 19038200,
       "high52w": 47.0612,
       "low52w": 39.03,
-      "sma50": 42.3904,
-      "sma200": 43.8958,
-      "market_time": "2026-12-03T00:00:00"
+      "sma50": 42.4914,
+      "sma200": 43.892,
+      "market_time": "2026-12-04T00:00:00"
     },
     "VOO": {
-      "price": 679.48,
-      "prev_close": 679.17,
-      "change": 0.05,
-      "change_pct": 0.05,
-      "change5d": 3.13,
-      "adv": 11633330,
-      "volume": 6047600,
+      "price": 669.37,
+      "prev_close": 679.48,
+      "change": -1.49,
+      "change_pct": -1.49,
+      "change5d": -0.06,
+      "adv": 11589810,
+      "volume": 6966800,
       "high52w": 718.47,
       "low52w": 575.3011,
-      "sma50": 693.7313,
-      "sma200": 672.9163,
-      "market_time": "2026-12-03T00:00:00",
-      "ytd_pct": 8.15
+      "sma50": 693.0151,
+      "sma200": 673.1425,
+      "market_time": "2026-12-04T00:00:00",
+      "ytd_pct": 6.54
     },
     "QQQ": {
-      "price": 672.16,
-      "prev_close": 666.26,
-      "change": 0.89,
-      "change_pct": 0.89,
-      "change5d": 6.03,
-      "adv": 61543725,
-      "volume": 39451400,
+      "price": 654.41,
+      "prev_close": 672.16,
+      "change": -2.64,
+      "change_pct": -2.64,
+      "change5d": 0.53,
+      "adv": 60409095,
+      "volume": 53018200,
       "high52w": 762.86,
-      "low52w": 554.4123,
-      "sma50": 700.0308,
-      "sma200": 684.0693,
-      "market_time": "2026-12-03T00:00:00",
-      "ytd_pct": 9.63
+      "low52w": 554.4124,
+      "sma50": 698.297,
+      "sma200": 684.3342,
+      "market_time": "2026-12-04T00:00:00",
+      "ytd_pct": 6.73
     },
     "EWY": {
-      "price": 155.19,
-      "prev_close": 148.3,
-      "change": 4.65,
-      "change_pct": 4.65,
-      "change5d": 20.13,
-      "adv": 18248455,
-      "volume": 16886100,
+      "price": 148.08,
+      "prev_close": 155.19,
+      "change": -4.58,
+      "change_pct": -4.58,
+      "change5d": 8.99,
+      "adv": 18251750,
+      "volume": 17385100,
       "high52w": 220.89,
       "low52w": 88.4,
-      "sma50": 156.3578,
-      "sma200": 164.7842,
-      "market_time": "2026-12-03T00:00:00",
-      "ytd_pct": 51.82
+      "sma50": 155.6688,
+      "sma200": 164.8485,
+      "market_time": "2026-12-04T00:00:00",
+      "ytd_pct": 44.86
     },
     "GLD": {
-      "price": 342.82,
-      "prev_close": 335.41,
-      "change": 2.21,
-      "change_pct": 2.21,
-      "change5d": 4.69,
-      "adv": 10861175,
-      "volume": 14314100,
+      "price": 346.91,
+      "prev_close": 342.82,
+      "change": 1.19,
+      "change_pct": 1.19,
+      "change5d": 3.74,
+      "adv": 11001490,
+      "volume": 13229900,
       "high52w": 509.7,
       "low52w": 313.96,
-      "sma50": 364.7342,
-      "sma200": 400.7704,
-      "market_time": "2026-12-03T00:00:00"
+      "sma50": 363.8386,
+      "sma200": 400.2071,
+      "market_time": "2026-12-04T00:00:00"
     },
     "SPY": {
-      "price": 739.18,
-      "prev_close": 738.86,
-      "change": 0.04,
-      "change_pct": 0.04,
-      "change5d": 3.14,
-      "adv": 63840255,
-      "volume": 36654300,
+      "price": 728.08,
+      "prev_close": 739.18,
+      "change": -1.5,
+      "change_pct": -1.5,
+      "change5d": -0.03,
+      "adv": 62572410,
+      "volume": 53833000,
       "high52w": 781.62,
       "low52w": 626.1083,
-      "sma50": 754.6758,
-      "sma200": 732.1759,
-      "market_time": "2026-12-03T00:00:00"
+      "sma50": 753.8938,
+      "sma200": 732.4204,
+      "market_time": "2026-12-04T00:00:00"
     },
     "^VIX": {
-      "price": 18.46,
-      "prev_close": 18.38,
-      "change": 0.44,
-      "change_pct": 0.44
+      "price": 21.78,
+      "prev_close": 21.67,
+      "change": 0.51,
+      "change_pct": 0.51
     },
     "THB=X": {
-      "price": 33.86,
-      "prev_close": 34.01,
-      "change": -0.44,
-      "change_pct": -0.44
+      "price": 33.81,
+      "prev_close": 33.814,
+      "change": -0.01,
+      "change_pct": -0.01
     }
   },
   "ytd_ref": {
@@ -995,171 +995,171 @@
   },
   "gate": {
     "vix_freeze": false,
-    "vix": 18.46,
+    "vix": 21.78,
     "thb_zone": "B",
-    "thb": 33.86
+    "thb": 33.81
   },
   "adv": {
-    "PLTR": {
-      "adv_20d": 23487435,
-      "today_vol": 15373000,
-      "adv_ratio": 0.65,
-      "gate_met": false
-    },
-    "PL": {
-      "adv_20d": 7035915,
-      "today_vol": 4746900,
-      "adv_ratio": 0.67,
+    "LITE": {
+      "adv_20d": 5098020,
+      "today_vol": 3738500,
+      "adv_ratio": 0.73,
       "gate_met": false
     },
     "SATL": {
-      "adv_20d": 5487455,
-      "today_vol": 4420900,
-      "adv_ratio": 0.81,
-      "gate_met": false
-    },
-    "FN": {
-      "adv_20d": 1247575,
-      "today_vol": 672700,
-      "adv_ratio": 0.54,
-      "gate_met": false
-    },
-    "KTOS": {
-      "adv_20d": 5100480,
-      "today_vol": 4019300,
-      "adv_ratio": 0.79,
-      "gate_met": false
-    },
-    "ENTG": {
-      "adv_20d": 3627800,
-      "today_vol": 4283400,
-      "adv_ratio": 1.18,
-      "gate_met": false
-    },
-    "ONTO": {
-      "adv_20d": 1214060,
-      "today_vol": 680600,
-      "adv_ratio": 0.56,
-      "gate_met": false
-    },
-    "MOD": {
-      "adv_20d": 2844840,
-      "today_vol": 1401100,
+      "adv_20d": 5531545,
+      "today_vol": 2725600,
       "adv_ratio": 0.49,
       "gate_met": false
     },
-    "RKLB": {
-      "adv_20d": 18960460,
-      "today_vol": 11281800,
-      "adv_ratio": 0.6,
+    "ONTO": {
+      "adv_20d": 1173645,
+      "today_vol": 655400,
+      "adv_ratio": 0.56,
       "gate_met": false
     },
-    "BWXT": {
-      "adv_20d": 1412315,
-      "today_vol": 1637000,
-      "adv_ratio": 1.16,
+    "PL": {
+      "adv_20d": 6881215,
+      "today_vol": 6696200,
+      "adv_ratio": 0.97,
       "gate_met": false
     },
     "NBIS": {
-      "adv_20d": 34703180,
-      "today_vol": 30336600,
-      "adv_ratio": 0.87,
+      "adv_20d": 35077445,
+      "today_vol": 28159300,
+      "adv_ratio": 0.8,
       "gate_met": false
     },
-    "FORM": {
-      "adv_20d": 1515280,
-      "today_vol": 1291500,
-      "adv_ratio": 0.85,
+    "BWXT": {
+      "adv_20d": 1377110,
+      "today_vol": 1351500,
+      "adv_ratio": 0.98,
+      "gate_met": false
+    },
+    "RKLB": {
+      "adv_20d": 18588245,
+      "today_vol": 11644700,
+      "adv_ratio": 0.63,
+      "gate_met": false
+    },
+    "FN": {
+      "adv_20d": 1201660,
+      "today_vol": 738400,
+      "adv_ratio": 0.61,
+      "gate_met": false
+    },
+    "PLTR": {
+      "adv_20d": 22507575,
+      "today_vol": 14713200,
+      "adv_ratio": 0.65,
       "gate_met": false
     },
     "TSEM": {
-      "adv_20d": 3350775,
-      "today_vol": 1986900,
-      "adv_ratio": 0.59,
+      "adv_20d": 3229765,
+      "today_vol": 1936500,
+      "adv_ratio": 0.6,
       "gate_met": false
     },
-    "LITE": {
-      "adv_20d": 5367830,
-      "today_vol": 4128200,
-      "adv_ratio": 0.77,
+    "ENTG": {
+      "adv_20d": 3702945,
+      "today_vol": 3844000,
+      "adv_ratio": 1.04,
+      "gate_met": false
+    },
+    "KTOS": {
+      "adv_20d": 4888015,
+      "today_vol": 2332700,
+      "adv_ratio": 0.48,
+      "gate_met": false
+    },
+    "MOD": {
+      "adv_20d": 2440145,
+      "today_vol": 3107800,
+      "adv_ratio": 1.27,
+      "gate_met": false
+    },
+    "FORM": {
+      "adv_20d": 1463045,
+      "today_vol": 659100,
+      "adv_ratio": 0.45,
       "gate_met": false
     }
   },
   "news": {
     "VRT": {
-      "headline": "George Soros and 4 Other Big Funds Bought Parker-Hannifin Last Quarter, While 5 Sold. Who\u2019s Right?",
-      "publisher": "TIKR",
-      "date": "2026-12-03"
+      "headline": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+      "publisher": "Zacks",
+      "date": "2026-12-07"
     },
     "ASTS": {
-      "headline": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-03"
+      "headline": "What Makes Planet Labs (PL) a Compelling Idea for 2027?",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-07"
     },
     "VST": {
-      "headline": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
-      "publisher": "POWER Magazine",
-      "date": "2026-12-03"
+      "headline": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
+      "publisher": "TIKR",
+      "date": "2026-12-06"
     },
     "MU": {
-      "headline": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
-      "publisher": "TheStreet",
-      "date": "2026-12-03"
+      "headline": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
+      "publisher": "Motley Fool",
+      "date": "2026-12-07"
     },
     "APH": {
-      "headline": "Three Amphenol Executives Are Cashing Out. Should Investors Worry?",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-03"
+      "headline": "New Strong Buy Stocks for December 7th",
+      "publisher": "Zacks",
+      "date": "2026-12-07"
     },
     "ANET": {
-      "headline": "Roth MKM\u2019s $200 Target Says Credo\u2019s Selloff Went Too Far",
-      "publisher": "TIKR",
-      "date": "2026-12-03"
+      "headline": "Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "date": "2026-12-06"
     },
     "TSM": {
-      "headline": "Nvidia admits its chips reach China: What that costs shareholders",
-      "publisher": "Yahoo Finance Video",
-      "date": "2026-12-03"
+      "headline": "MediaTek-Denso automotive chip project put on hold \u2013 report",
+      "publisher": "Just Auto",
+      "date": "2026-12-07"
     },
     "ONDS": {
-      "headline": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-03"
+      "headline": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
+      "publisher": "TIKR",
+      "date": "2026-12-05"
     },
     "FN": {
-      "headline": "Zacks.com featured highlights include Intuitive Surgical, Fabrinet and RTX",
-      "publisher": "Zacks",
-      "date": "2026-12-03"
+      "headline": "Fabrinet's 2027 Outlook: Scaling Optical Manufacturing for AI Infrastructure Demand",
+      "publisher": "Motley Fool",
+      "date": "2026-12-04"
     },
     "COHR": {
-      "headline": "Short Sellers Doubt Coherent\u2019s (COHR) Spending Spree. Will AI Optics Demand Pay Off?",
-      "publisher": "Insider Monkey",
-      "date": "2026-12-03"
+      "headline": "New Strong Buy Stocks for December 7th",
+      "publisher": "Zacks",
+      "date": "2026-12-07"
     },
     "TSEM": {
-      "headline": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
-      "publisher": "Simply Wall St.",
-      "date": "2026-11-28"
+      "headline": "5 Stocks That Will Make You Rich in 2027",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-07"
     },
     "BWXT": {
-      "headline": "BWX Technologies (BWXT) Stock Fair Value Edges Lower As Analysts Reset Expectations",
+      "headline": "BWX Technologies (BWXT) Secured A HALEU Fuel Processing Contract",
       "publisher": "Simply Wall St.",
       "date": "2026-12-04"
     },
     "MOD": {
-      "headline": "Modine Manufacturing Company (MOD) Was Sold to Reduce AI Exposure: What Does This Mean for Investors?",
-      "publisher": "Insider Monkey",
-      "date": "2026-12-03"
+      "headline": "Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal",
+      "publisher": "Investing.com",
+      "date": "2026-12-07"
     },
     "NBIS": {
-      "headline": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dylan Patel Says It \u201cStruck Gold\u201d",
-      "publisher": "TIKR",
-      "date": "2026-12-03"
+      "headline": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
+      "publisher": "Stocktwits",
+      "date": "2026-12-07"
     },
     "FORM": {
-      "headline": "FormFactor (FORM) Stock May Be 15% Undervalued On Record Q3 Revenue",
+      "headline": "3 AI Infrastructure Stocks To Watch With Up To 43% Earnings Growth",
       "publisher": "Simply Wall St.",
-      "date": "2026-12-03"
+      "date": "2026-12-06"
     },
     "ENTG": {
       "headline": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
@@ -1167,14 +1167,14 @@
       "date": "2026-12-02"
     },
     "ONTO": {
-      "headline": "Onto Innovation (ONTO) Raises Guidance but Faces Headwinds From Semiconductor Sentiment",
-      "publisher": "Insider Monkey",
-      "date": "2026-11-30"
+      "headline": "3 AI Memory Stocks to Watch After the Solidigm NAND Project Cancellation",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-05"
     },
     "LITE": {
-      "headline": "Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull",
-      "publisher": "TipRanks",
-      "date": "2026-12-03"
+      "headline": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+      "publisher": "Simply Wall St.",
+      "date": "2026-12-07"
     },
     "QRVO": {
       "headline": "Qorvo (QRVO) Stock Could Be Trading At A Premium To Cash Flow",
@@ -1182,14 +1182,14 @@
       "date": "2026-11-15"
     },
     "PLTR": {
-      "headline": "Cathie Wood sells $10.9 million of surging AI stock",
-      "publisher": "TheStreet",
-      "date": "2026-12-03"
+      "headline": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+      "publisher": "Motley Fool",
+      "date": "2026-12-07"
     },
     "KTOS": {
-      "headline": "RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk",
-      "publisher": "Simply Wall St.",
-      "date": "2026-12-03"
+      "headline": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
+      "publisher": "Zacks",
+      "date": "2026-12-04"
     },
     "SKYT": {
       "headline": "IonQ, SoundHound and Unity Earnings Previews: What Investors Should Watch",
@@ -1197,9 +1197,9 @@
       "date": "2026-11-04"
     },
     "RKLB": {
-      "headline": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
-      "publisher": "Motley Fool",
-      "date": "2026-12-03"
+      "headline": "Rocket Lab\u2019s Neutron Delay Puts Jim Cramer\u2019s Speculative Pick to the Test",
+      "publisher": "Insider Monkey",
+      "date": "2026-12-06"
     },
     "SATL": {
       "headline": "The Dates That Matter Most For Planet Labs Stock",
@@ -1207,9 +1207,9 @@
       "date": "2026-11-24"
     },
     "PL": {
-      "headline": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
-      "publisher": "24/7 Wall St.",
-      "date": "2026-12-02"
+      "headline": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+      "publisher": "Yahoo Finance",
+      "date": "2026-12-06"
     }
   }
 }
